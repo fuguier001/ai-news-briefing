@@ -1,0 +1,28 @@
+# 配置文件（包含敏感信息）
+config.json
+.env
+
+# 输出目录
+output/
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# 日志
+*.log

@@ -1,0 +1,13 @@
+{
+  "glm_api_key": "your_glm_api_key_here",
+  "email": {
+    "smtp_server": "smtp.qq.com",
+    "smtp_port": 587,
+    "sender_email": "your_email@qq.com",
+    "sender_name": "AI圈快讯",
+    "auth_code": "your_qq_auth_code",
+    "recipient_email": "recipient@qq.com"
+  },
+  "output_dir": "./output",
+  "image_output_path": "./output/AI圈快讯_{date}.png"
+}
